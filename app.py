@@ -44,7 +44,12 @@ SECRET PHRASE (must appear on the app page): ISOM5160-HW2-SMS
 #     YOUR app run. Comment on the cost of a false positive (blocking a
 #     legitimate SMS, such as a bank or one-time code message) versus a
 #     false negative (missing a spam or scam-like message).
-#   YOUR_ANSWER:
+#   YOUR_ANSWER: The model achieved 99% accuracy on the 100-sample test,
+#                but accuracy alone is insufficient for business reliance.
+#                False positives could block legitimate bank messages or one-time passwords, 
+#                disrupting business operations. False negatives could expose employees to scams
+#                and financial losses. Further testing on larger and more diverse datasets is 
+#                necessary before business deployment.
 #
 # =============================================================================
 
